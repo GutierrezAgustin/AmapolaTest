@@ -1,0 +1,42 @@
+<div class="app-shell">
+  <header class="topbar">
+    <a class="brand" routerLink="/">
+      <img class="brand-logo" src="/brand/logo-amapola.png" alt="Logo de Amapola" />
+      <div class="brand-copy">
+        <span class="brand-kicker">Articulos de joyeria</span>
+        <strong>{{ settings.storeName }}</strong>
+        <p>{{ settings.storeTagline }}</p>
+      </div>
+    </a>
+
+    <div class="topbar-actions">
+      <nav class="topbar-nav">
+        <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+          Coleccion
+        </a>
+        <a routerLink="/carrito" routerLinkActive="active">
+          Carrito
+          <span class="cart-badge">{{ cartService.totalItems() }}</span>
+        </a>
+      </nav>
+
+      <a class="social-link" [href]="settings.instagramUrl" target="_blank" rel="noreferrer">
+        &#64;{{ settings.instagramHandle }}
+      </a>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <router-outlet />
+  </main>
+
+  <a
+    class="floating-whatsapp"
+    [href]="floatingWhatsAppUrl"
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Consultar por WhatsApp"
+  >
+    WhatsApp
+  </a>
+</div>

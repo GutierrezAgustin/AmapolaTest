@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --bg-main: #fff8fb;
+  --bg-card: rgba(255, 255, 255, 0.84);
+  --bg-card-strong: rgba(255, 255, 255, 0.95);
+  --border-soft: rgba(151, 122, 136, 0.18);
+  --text-strong: #2d2130;
+  --text-soft: #5c4953;
+  --text-muted: #806c77;
+  --accent-soft: #d78bb1;
+  --accent-strong: #b75a86;
+  --accent-warm: #f1d8b8;
+  --shadow-soft: 0 20px 45px rgba(124, 90, 108, 0.08);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text-strong);
+  background: var(--bg-main);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(241, 216, 184, 0.45), transparent 24%),
+    radial-gradient(circle at top right, rgba(215, 139, 177, 0.2), transparent 26%),
+    linear-gradient(180deg, #fffdfd 0%, #fff8fb 48%, #fff4f8 100%);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}

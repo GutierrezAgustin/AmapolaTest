@@ -9,7 +9,7 @@ export class ProductService {
   private readonly http = inject(HttpClient);
 
   private readonly productsRequest = this.http
-    .get<Product[]>('/data/productos.json')
+    .get<Product[]>('data/productos.json')
     .pipe(shareReplay(1));
 
   getProducts(): Observable<Product[]> {

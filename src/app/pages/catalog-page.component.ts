@@ -15,7 +15,7 @@ import { ProductService } from '../services/product.service';
   imports: [CommonModule, FormsModule, RouterLink, ProductCardComponent],
   template: `
     <section class="hero">
-      <div class="hero-copy-block">
+      <div class="hero-copy-block" [style.background-image]="heroBackground">
         <p class="eyebrow">Joyeria con estilo propio</p>
         <h1>Piezas delicadas para regalar, combinar y brillar todos los dias.</h1>
         <p class="hero-copy">
@@ -31,7 +31,7 @@ import { ProductService } from '../services/product.service';
       </div>
 
       <aside class="hero-card">
-        <img class="hero-logo" src="/brand/logo-amapola.png" alt="Marca Amapola" />
+        <img class="hero-logo" src="brand/logo-amapola.png" alt="Marca Amapola" />
         <p>{{ settings.storeName }}</p>
         <strong>{{ featuredCount() }} piezas destacadas</strong>
         <span>{{ cartService.totalItems() }} seleccionados en tu carrito</span>
@@ -141,9 +141,8 @@ import { ProductService } from '../services/product.service';
 
     .hero-copy-block {
       padding: 1.75rem;
-      background:
-        linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 248, 252, 0.85)),
-        url('/brand/tarjeta-presentacion.jpeg') center/cover;
+      background-position: center;
+      background-size: cover;
     }
 
     .eyebrow {
@@ -330,6 +329,8 @@ import { ProductService } from '../services/product.service';
 export class CatalogPageComponent {
   protected readonly cartService = inject(CartService);
   protected readonly settings = APP_SETTINGS;
+  protected readonly heroBackground =
+    "linear-gradient(135deg, rgba(255, 255, 255, 0.95), rgba(255, 248, 252, 0.85)), url('brand/tarjeta-presentacion.jpeg')";
 
   private readonly productService = inject(ProductService);
   private readonly products = toSignal(this.productService.getProducts(), { initialValue: [] });

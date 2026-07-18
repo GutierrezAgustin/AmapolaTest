@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Collar Corazon Luz",
+    "price": 23900,
+    "category": "Collares",
+    "material": "Acero dorado",
+    "image": "brand/collar-corazon.jpeg",
+    "shortDescription": "Cadena dorada con dije de corazon y brillo central.",
+    "description": "Una pieza delicada para usar sola o en capas. Su dije en forma de corazon aporta un detalle romantico y facil de combinar para todos los dias.",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "Set Perlas Sutiles",
+    "price": 19800,
+    "category": "Perlas",
+    "material": "Plata 925",
+    "image": "brand/anillos-perla.jpeg",
+    "shortDescription": "Combinacion de anillos plateados con perlas y brillo suave.",
+    "description": "Ideal para quienes buscan una estetica delicada y luminosa. Las perlas suman un aire clasico que viste la mano sin perder frescura.",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "Anillo Garden Party",
+    "price": 27600,
+    "category": "Anillos",
+    "material": "Plata y oro",
+    "image": "brand/anillos-colores.jpeg",
+    "shortDescription": "Anillo protagonista con piedras de color y acabado brillante.",
+    "description": "Pensado para looks alegres y con personalidad. Sus tonos multicolor lo convierten en una pieza ideal para levantar cualquier conjunto.",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "name": "Trio Rubi Fest",
+    "price": 22100,
+    "category": "Anillos",
+    "material": "Acero quirurgico",
+    "image": "brand/anillos-rojos.jpeg",
+    "shortDescription": "Mix de anillos con piedras rojas y detalles llamativos.",
+    "description": "Una seleccion con energia y presencia visual. Perfecta para sumar color, brillo y una nota intensa a un look simple.",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "Linea Plata Brillo",
+    "price": 18400,
+    "category": "Plata",
+    "material": "Plata 925",
+    "image": "brand/anillos-plata.jpeg",
+    "shortDescription": "Anillos plateados con zirconias y disenos finos para combinar.",
+    "description": "Una opcion versatil para usar de dia o de noche. El acabado plateado con brillo hace que cada pieza se vea elegante sin exagerar.",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "Gift Edit Corazon",
+    "price": 25900,
+    "category": "Regalos",
+    "material": "Oro 18K",
+    "image": "brand/collar-corazon.jpeg",
+    "shortDescription": "Pieza de regalo con aire romantico y acabado dorado.",
+    "description": "Una eleccion segura para regalar. El corazon y el brillo central le dan ese gesto especial que funciona en fechas importantes o detalles espontaneos.",
+    "featured": false
+  }
+]

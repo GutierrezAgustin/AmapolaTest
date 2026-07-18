@@ -5,6 +5,9 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
+    "build:pages": "ng build --base-href /AmapolaTest/",
+    "prepare:pages": "pwsh -NoProfile -ExecutionPolicy Bypass -File scripts/prepare-pages.ps1",
+    "pages": "npm run build:pages && npm run prepare:pages",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
